@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
+<rect width="1200" height="270" rx="18" fill="#f6f8fb"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#e5efff" stroke="#3567a8" stroke-width="2">
+<rect x="25" y="65" width="170" height="120" rx="12"/><rect x="225" y="65" width="170" height="120" rx="12"/><rect x="425" y="65" width="170" height="120" rx="12"/><rect x="625" y="65" width="170" height="120" rx="12"/><rect x="825" y="65" width="170" height="120" rx="12"/>
+</g>
+<rect x="1025" y="65" width="150" height="120" rx="12" fill="#e5f5ec" stroke="#27804f" stroke-width="2"/>
+<g fill="#172b4d" font-size="18" font-weight="bold">
+<text x="110" y="105">1. Measure</text><text x="310" y="105">2. SPC /</text><text x="310" y="130">Capability</text><text x="510" y="105">3. Defect</text><text x="510" y="130">Analysis</text><text x="710" y="105">4. NCR /</text><text x="710" y="130">CAPA</text><text x="910" y="105">5. ITP /</text><text x="910" y="130">Inspection</text><text x="1100" y="105">6. Review</text><text x="1100" y="130">& Release</text>
+</g>
+<g stroke="#61748d" stroke-width="3" fill="none"><path d="M195 125 H220 M395 125 H420 M595 125 H620 M795 125 H820 M995 125 H1020"/><path d="M212 117 L220 125 L212 133 M412 117 L420 125 L412 133 M612 117 L620 125 L612 133 M812 117 L820 125 L812 133 M1012 117 L1020 125 L1012 133"/></g>
+<text x="600" y="230" fill="#53657d" font-size="15">Evidence → Analysis → Corrective action → Authorized quality decision</text>
+</g></svg>

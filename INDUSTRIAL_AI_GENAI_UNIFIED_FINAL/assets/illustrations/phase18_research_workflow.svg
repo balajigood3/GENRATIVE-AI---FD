@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<rect width="1000" height="420" rx="22" fill="#f5f7fb"/>
+<text x="500" y="48" font-family="Arial" font-size="25" text-anchor="middle" fill="#172554">Phase 18 · Offline Research-to-Innovation Workflow</text>
+<g font-family="Arial" text-anchor="middle" fill="#172554" stroke="#64748b" stroke-width="2">
+<rect x="35" y="130" width="165" height="105" rx="14" fill="#dbeafe"/><text x="117" y="168" stroke="none" font-size="18">Controlled</text><text x="117" y="193" stroke="none" font-size="18">Sources</text>
+<rect x="235" y="130" width="165" height="105" rx="14" fill="#e0e7ff"/><text x="317" y="168" stroke="none" font-size="18">Evidence</text><text x="317" y="193" stroke="none" font-size="18">Synthesis</text>
+<rect x="435" y="130" width="165" height="105" rx="14" fill="#dcfce7"/><text x="517" y="168" stroke="none" font-size="18">Knowledge</text><text x="517" y="193" stroke="none" font-size="18">Gaps</text>
+<rect x="635" y="130" width="165" height="105" rx="14" fill="#fef3c7"/><text x="717" y="168" stroke="none" font-size="18">Innovation</text><text x="717" y="193" stroke="none" font-size="18">Ideas</text>
+<rect x="835" y="130" width="130" height="105" rx="14" fill="#fee2e2"/><text x="900" y="168" stroke="none" font-size="18">Experiment</text><text x="900" y="193" stroke="none" font-size="18">Drafts</text>
+</g>
+<g stroke="#475569" stroke-width="3" fill="none"><path d="M200 182H230 M400 182H430 M600 182H630 M800 182H830"/><path d="M222 174l8 8-8 8 M422 174l8 8-8 8 M622 174l8 8-8 8 M822 174l8 8-8 8"/></g>
+<text x="500" y="300" font-family="Arial" font-size="17" text-anchor="middle" fill="#334155">Human review · Source provenance · Contradiction tracking · Approval gates</text>
+<text x="500" y="340" font-family="Arial" font-size="15" text-anchor="middle" fill="#475569">Tamil + English | Streamlit + Python | SQLite | Offline-first | No paid APIs</text>
+</svg>
