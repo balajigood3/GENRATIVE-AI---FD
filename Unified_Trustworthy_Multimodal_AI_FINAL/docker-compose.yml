@@ -1,0 +1,12 @@
+services:
+  ai-platform:
+    build: .
+    container_name: unified-trustworthy-ai
+    ports:
+      - "8501:8501"
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
