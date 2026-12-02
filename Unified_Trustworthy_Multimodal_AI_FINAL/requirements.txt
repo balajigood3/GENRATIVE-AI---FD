@@ -1,0 +1,17 @@
+streamlit>=1.39,<2
+pandas>=2.1,<3
+numpy>=1.26,<3
+plotly>=5.20,<7
+python-dotenv>=1.0,<2
+requests>=2.31,<3
+pypdf>=4.2,<7
+python-docx>=1.1,<2
+openpyxl>=3.1,<4
+Pillow>=10,<13
+pytesseract>=0.3.10,<1
+opencv-python-headless>=4.9,<5
+faster-whisper>=1.0,<2
+pytest>=8,<9
+
+# Optional local semantic retrieval (CPU-capable; model downloaded on first use)
+sentence-transformers>=3.0,<6
