@@ -1,0 +1,10 @@
+services:
+  industrial-ai:
+    build: .
+    container_name: industrial-ai-phase2
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config
+    restart: unless-stopped

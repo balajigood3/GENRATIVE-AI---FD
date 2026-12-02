@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430">
+<rect width="1100" height="430" rx="20" fill="#f5f7fb"/>
+<text x="550" y="48" text-anchor="middle" font-family="Arial" font-size="25" fill="#172554">Phase 19 · Validate → Transfer → Pilot → Evaluate</text>
+<g font-family="Arial" font-size="17" text-anchor="middle" stroke="#64748b" stroke-width="2" fill="#dbeafe">
+<rect x="35" y="130" width="190" height="115" rx="15"/><text x="130" y="175" stroke="none" fill="#172554">Engineering</text><text x="130" y="200" stroke="none" fill="#172554">Validation</text>
+<rect x="255" y="130" width="190" height="115" rx="15" fill="#e0e7ff"/><text x="350" y="175" stroke="none" fill="#172554">Technology</text><text x="350" y="200" stroke="none" fill="#172554">Transfer</text>
+<rect x="475" y="130" width="190" height="115" rx="15" fill="#dcfce7"/><text x="570" y="175" stroke="none" fill="#172554">Pilot Readiness</text><text x="570" y="200" stroke="none" fill="#172554">Evidence Gates</text>
+<rect x="695" y="130" width="170" height="115" rx="15" fill="#fef3c7"/><text x="780" y="175" stroke="none" fill="#172554">Controlled</text><text x="780" y="200" stroke="none" fill="#172554">Pilot</text>
+<rect x="895" y="130" width="170" height="115" rx="15" fill="#fee2e2"/><text x="980" y="175" stroke="none" fill="#172554">Evaluation &</text><text x="980" y="200" stroke="none" fill="#172554">Scale-up Review</text>
+</g>
+<g stroke="#475569" stroke-width="3" fill="none"><path d="M225 188H250 M445 188H470 M665 188H690 M865 188H890"/><path d="M242 180l8 8-8 8 M462 180l8 8-8 8 M682 180l8 8-8 8 M882 180l8 8-8 8"/></g>
+<text x="550" y="310" text-anchor="middle" font-family="Arial" font-size="17" fill="#334155">Human approval · Configuration control · Evidence traceability · Stop / rollback safeguards</text>
+<text x="550" y="350" text-anchor="middle" font-family="Arial" font-size="15" fill="#475569">Tamil + English | Streamlit + Python | SQLite | Offline-first | No paid APIs</text>
+</svg>

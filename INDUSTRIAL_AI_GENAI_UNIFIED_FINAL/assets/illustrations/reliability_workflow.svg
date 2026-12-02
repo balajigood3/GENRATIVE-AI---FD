@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="1100" height="520" fill="#f7f9fc"/>
+<text x="550" y="42" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#183153">Industrial Reliability & Asset Integrity Workflow</text>
+<g font-family="Arial" text-anchor="middle" font-size="17" fill="#183153" stroke="#456" stroke-width="2">
+<rect x="40" y="105" width="210" height="105" rx="14" fill="#e4f0ff"/><text x="145" y="145" stroke="none">Verified Asset Data</text><text x="145" y="174" stroke="none" font-size="14">Historian · CMMS · NDT</text>
+<rect x="300" y="105" width="210" height="105" rx="14" fill="#e6f6ef"/><text x="405" y="145" stroke="none">Reliability Metrics</text><text x="405" y="174" stroke="none" font-size="14">MTBF · MTTR · OEE</text>
+<rect x="560" y="105" width="210" height="105" rx="14" fill="#fff2dc"/><text x="665" y="145" stroke="none">Risk Screening</text><text x="665" y="174" stroke="none" font-size="14">FMEA · Criticality · RBI inputs</text>
+<rect x="820" y="105" width="240" height="105" rx="14" fill="#f0eaff"/><text x="940" y="145" stroke="none">Integrity Review</text><text x="940" y="174" stroke="none" font-size="14">Inspection evidence · Engineer</text>
+<path d="M250 157 H300 M510 157 H560 M770 157 H820" stroke="#456" fill="none"/><path d="M290 150 L300 157 L290 164 M550 150 L560 157 L550 164 M810 150 L820 157 L810 164" fill="none"/>
+<rect x="175" y="315" width="300" height="105" rx="14" fill="#e4f0ff"/><text x="325" y="355" stroke="none">Approved Maintenance Plan</text><text x="325" y="384" stroke="none" font-size="14">Permit · Isolation · Resources</text>
+<rect x="625" y="315" width="300" height="105" rx="14" fill="#e6f6ef"/><text x="775" y="355" stroke="none">Verified Closure & Learning</text><text x="775" y="384" stroke="none" font-size="14">Work history · Reinspection · Audit</text>
+<path d="M940 210 V265 H325 V315 M475 367 H625" stroke="#456" fill="none"/><path d="M318 305 L325 315 L332 305 M615 360 L625 367 L615 374" fill="none"/>
+</g>
+<text x="550" y="485" text-anchor="middle" font-family="Arial" font-size="15" fill="#8a2d2d">Advisory workflow only — no automatic control, permit, isolation or fitness-for-service authorization</text>
+</svg>
